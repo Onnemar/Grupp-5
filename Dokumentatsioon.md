@@ -1,8 +1,8 @@
-###Arduino sketch kood:
+### Arduino sketch kood:
 
 
 
-###Ühendused:
+### Ühendused:
 Joonisel on kasutatud Uno R3 asemel kasutada Arduino R4 wifi ja DIP switchi asemel dfplayer
 
 
@@ -10,7 +10,7 @@ Joonisel on kasutatud Uno R3 asemel kasutada Arduino R4 wifi ja DIP switchi asem
 
 
 
-###Spetifikatsioonid:
+### Spetifikatsioonid:
 
 dfplayer
 2 kõlarit
@@ -21,7 +21,7 @@ Arduino R4 wifi
 PIR andur
 
 
-###Valmistamine:
+### Valmistamine:
 
 Ümbrise jaoks kasutades papp karpi, lõigake kaks ava ja kinnitage esi plaadi ülemisse osas sissepoole kõlarid kahepoolse teibiga. Karbi küljele teha augud, läbi mille lähevad traadid, mis on rootori küljes.
 Pinpad kinnita teibiga karbi sisse nii, et kõik mahuks avadest läbi.
@@ -29,6 +29,6 @@ Kui servo mootor on 90 kraadi seisundis, lisa risti seisundisse traat ja otsad v
 Laadida mp3 mängijale heli fail. Nimi peab olema 0001.mp3.
 
 
-###Kasutamine:
+### Kasutamine:
 
 PIR andurist mööda liikudes, hakkab mp3 mängijast mängima muusika ja servo hakkab liikuma. Pärast seda nupule vajutades jääb seisma ja pärast mõnda sekundit hakkab PIR uuesti liikumist ootama.
