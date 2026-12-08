@@ -20,7 +20,7 @@ Laadida mp3 mängijale heli fail. Nimi peab olema 0001.mp3.
 Joonisel on kasutatud Uno R3 asemel kasutada Arduino R4 wifi ja DIP switchi asemel dfplayer, ning servo on 3 juhtmega
 
 
-[{link joonisele}](https://www.tinkercad.com/things/3GelhVMw0cE-bodacious-albar-jaagub?sharecode=HPGOQ3_pw4c-1Dmf1js5uBEWLZD1iG6T040m8Y_uBEo)
+[link joonisele](https://www.tinkercad.com/things/3GelhVMw0cE-bodacious-albar-jaagub?sharecode=HPGOQ3_pw4c-1Dmf1js5uBEWLZD1iG6T040m8Y_uBEo)
 
 
 ### Kasutamine:
