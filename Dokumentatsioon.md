@@ -27,6 +27,10 @@ Joonisel on kasutatud Uno R3 asemel kasutada Arduino R4 wifi ja DIP switchi asem
 
 PIR andurist mööda liikudes, hakkab mp3 mängijast mängima muusika ja servo hakkab liigutama roboti käsi. Pärast seda nupule vajutades jääb seisma ja pärast viite sekundit hakkab PIR uuesti liikumist ootama.
 
+### Valminud robot:
+
+<img width="720" height="1242" alt="image" src="https://github.com/user-attachments/assets/a442dfa1-05d2-4eb2-8250-1be7e55aee2f" />
+
 
 ### Arduino sketch kood:
 ```
