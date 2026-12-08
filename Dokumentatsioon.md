@@ -168,12 +168,12 @@ Joonisel on kasutatud Uno R3 asemel kasutada Arduino R4 wifi ja DIP switchi asem
 
 ### Spetifikatsioonid:
 
-dfplayer
-2 kõlarit
-servo mootor
-nupp
-Arduino R4 wifi
-4 AA patareid
+dfplayer,
+2 kõlarit,
+servo mootor,
+nupp,
+Arduino R4 wifi,
+4 AA patareid,
 PIR andur
 
 
