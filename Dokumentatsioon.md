@@ -1,3 +1,33 @@
+### Spetifikatsioonid:
+
+dfplayer,
+2 kõlarit,
+servo mootor,
+nupp,
+Arduino R4 wifi,
+4 AA patareid,
+pasiivne infapunaandur - PIR
+
+
+### Valmistamine:
+
+Ümbrise jaoks kasutades papp karpi, lõigake kaks ava ja kinnitage esi plaadi ülemisse osas sissepoole kõlarid kahepoolse teibiga. Karbi küljele teha augud, läbi mille lähevad traadid, mis on rootori küljes. Tee kõlaritest alla keskele kaks auku, läbi mille lähevad nupu juhtmed karbi sisse.
+Kui servo mootor on 90 kraadi seisundis, lisa risti seisundisse traat ja otsad väänata risti vastandikult mootorile. Sensori jaoks teha auk ja kinnitada nupust allapoole.
+Laadida mp3 mängijale heli fail. Nimi peab olema 0001.mp3.
+
+
+### Ühendused:
+Joonisel on kasutatud Uno R3 asemel kasutada Arduino R4 wifi ja DIP switchi asemel dfplayer, ning servo on 3 juhtmega
+
+
+[{link joonisele}](https://www.tinkercad.com/things/3GelhVMw0cE-bodacious-albar-jaagub?sharecode=HPGOQ3_pw4c-1Dmf1js5uBEWLZD1iG6T040m8Y_uBEo)
+
+
+### Kasutamine:
+
+PIR andurist mööda liikudes, hakkab mp3 mängijast mängima muusika ja servo hakkab liigutama roboti käsi. Pärast seda nupule vajutades jääb seisma ja pärast viite sekundit hakkab PIR uuesti liikumist ootama.
+
+
 ### Arduino sketch kood:
 ```
 #include <Servo.h>
@@ -155,35 +185,3 @@ void loop() {
   delay(10);
 }
 ```
-
-
-
-### Ühendused:
-Joonisel on kasutatud Uno R3 asemel kasutada Arduino R4 wifi ja DIP switchi asemel dfplayer, ning servo on 3 juhtmega
-
-
-[{link joonisele}](https://www.tinkercad.com/things/3GelhVMw0cE-bodacious-albar-jaagub?sharecode=HPGOQ3_pw4c-1Dmf1js5uBEWLZD1iG6T040m8Y_uBEo)
-
-
-
-### Spetifikatsioonid:
-
-dfplayer,
-2 kõlarit,
-servo mootor,
-nupp,
-Arduino R4 wifi,
-4 AA patareid,
-PIR andur
-
-
-### Valmistamine:
-
-Ümbrise jaoks kasutades papp karpi, lõigake kaks ava ja kinnitage esi plaadi ülemisse osas sissepoole kõlarid kahepoolse teibiga. Karbi küljele teha augud, läbi mille lähevad traadid, mis on rootori küljes. Tee kõlaritest alla keskele kaks auku, läbi mille lähevad nupu juhtmed karbi sisse.
-Kui servo mootor on 90 kraadi seisundis, lisa risti seisundisse traat ja otsad väänata risti vastandikult mootorile. Sensori jaoks teha auk ja kinnitada nupust allapoole.
-Laadida mp3 mängijale heli fail. Nimi peab olema 0001.mp3.
-
-
-### Kasutamine:
-
-PIR andurist mööda liikudes, hakkab mp3 mängijast mängima muusika ja servo hakkab liikuma. Pärast seda nupule vajutades jääb seisma ja pärast mõnda sekundit hakkab PIR uuesti liikumist ootama.
