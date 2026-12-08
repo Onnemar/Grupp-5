@@ -1,12 +1,12 @@
-### Spetifikatsioonid:
+### Komponendid:
 
-dfplayer,
-2 kõlarit,
-servo mootor,
-nupp,
-Arduino R4 wifi,
-4 AA patareid,
-pasiivne infapunaandur - PIR
+- dfplayer
+- 2 kõlarit
+- servo mootor
+- nupp
+- Arduino R4 wifi
+- 4 AA patareid
+- pasiivne infapunaandur - PIR
 
 
 ### Valmistamine:
