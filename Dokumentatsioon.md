@@ -1,12 +1,12 @@
 ### Komponendid:
 
-- dfplayer
+- DFPlayer
 - 2 kõlarit
-- servo mootor
-- nupp
+- Servo mootor
+- Nupp
 - Arduino R4 wifi
 - 4 AA patareid
-- pasiivne infapunaandur - PIR
+- Pasiivne infapunaandur - PIR
 
 
 ### Valmistamine:
