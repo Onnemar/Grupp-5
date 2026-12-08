@@ -1,3 +1,21 @@
+### Projekti eesmärk:
+
+- Projekti eesmärgiks oli luua robot, mis liigse süvenemise ajal segaks kasutajat, et vältida ajataju kadu.
+- Seadet saab kasutada näiteks meelelahutuseks, inimeste üllatamiseks ja tähelepanu juhtimiseks.
+- Peamised komponendid: arduino mikrokontroller, mp3 mängija, servo mootor, kõlarid ja pasiivne infrapunaandur.
+
+### Sisendid:
+
+- OFF nupp -> arduino mõõdab nupu signaali
+- liikumine -> PIR sensor loeb infrapuna muutumist
+
+### Väljundid:
+
+- muusika hakkab mängima / muusika lõppeb -> mp3 mängija
+- käed hakkavad liikuma / lõpetavad liikumise -> servo mootor
+- PIR andur lõpetab / alustab infrapuna mõõtmist -> PIR andur
+
+
 ### Komponendid:
 
 - DFPlayer
@@ -17,6 +35,7 @@ Laadida mp3 mängijale heli fail. Nimi peab olema 0001.mp3.
 
 
 ### Ühendused:
+
 Joonisel on kasutatud Uno R3 asemel kasutada Arduino R4 wifi ja DIP switchi asemel dfplayer, ning servo on 3 juhtmega
 
 
@@ -33,6 +52,7 @@ PIR andurist mööda liikudes, hakkab mp3 mängijast mängima muusika ja servo h
 
 
 ### Arduino sketch kood:
+
 ```
 #include <Servo.h>
 #include <SoftwareSerial.h>
