@@ -116,7 +116,7 @@ void setup() {
 
   }
 
-  player.volume(25);
+  player.volume(30);
 
   // Servo alguses välja lülitatud
   mootor.detach();
@@ -171,25 +171,31 @@ void loop() {
   // PIR liikumise tuvastamine
   if (pirOlek == HIGH && eelminePIR == LOW) {
 
-    if (!mootorSees) {
+    // Ootame 500 ms ja kontrollime uuesti
+    delay(500);
 
-      mootorSees = true;
+    if (digitalRead(pirAndur) == HIGH) {
 
-      player.loop(1);
+      if (!mootorSees) {
 
-      mootor.attach(servoViik, 500, 2500);
+        mootorSees = true;
 
-      mootoriAsend = 120;
-      mootor.write(mootoriAsend);
+        player.loop(1);
 
-      mootoriAeg = millis();
+        mootor.attach(servoViik, 500, 2500);
 
-      Serial.println("Liikumine tuvastatud!");
-      Serial.println("Muusika ja servo käivitatud!");
+        mootoriAsend = 120;
+        mootor.write(mootoriAsend);
+
+        mootoriAeg = millis();
+
+        Serial.println("Liikumine tuvastatud!");
+        Serial.println("Muusika ja servo käivitatud!");
+      }
     }
   }
 
-  eelminePIR = pirOlek;
+  eelminePIR = digitalRead(pirAndur);
 
   // Servo liikumine iga sekundi järel
   if (mootorSees) {
@@ -210,4 +216,5 @@ void loop() {
 
   delay(10);
 }
+
 ```
