@@ -116,7 +116,7 @@ void setup() {
 
   }
 
-  player.volume(5);
+  player.volume(25);
 
   // Servo alguses välja lülitatud
   mootor.detach();
